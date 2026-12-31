@@ -27,6 +27,7 @@
 | 🧗 **Wall Climb Detection** | Real-time Fence or wall climb detection using a line .  | Yolov8 + posing and Frame history window   |
 | 🤼 **Fight Detection** | Real-time Fight detection using person + pose detection with good Accuracy .  | Yolov8 + posing and Frame history window   |
 | 📝 **(Smart)AI Question Paper Generation** | Generate question papers from chapter-wise PDF/text content using intelligent token optimisation and suitable LLM selection for teachers and admins, reducing manual effort and paper creation time .  | LLMs + OpenRouter API + PDF/Text Processing + Smart Token Optimisation   |
+| 🎓 **AI Lesson Quality Coach** | Helps teachers evaluate lesson quality and understand students' learning needs by analysing lesson content and questions, generating detailed AI-driven feedback and actionable recommendations to improve teaching effectiveness. | LLMs + OpenRouter API + PDF/Text Processing + AI Content Analysis |
 
 
 ---
