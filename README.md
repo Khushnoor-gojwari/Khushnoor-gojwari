@@ -26,6 +26,7 @@
 | 📣 **Fall Detection** | Real-time Fall detection avoiding sitting and prayer positions  | Yolov8 + posing and Frame history window   |
 | 🧗 **Wall Climb Detection** | Real-time Fence or wall climb detection using a line .  | Yolov8 + posing and Frame history window   |
 | 🤼 **Fight Detection** | Real-time Fight detection using person + pose detection with good Accuracy .  | Yolov8 + posing and Frame history window   |
+| 📝 **(Smart)AI Question Paper Generation** | Generate question papers from chapter-wise PDF/text content using intelligent token optimisation and suitable LLM selection for teachers and admins, reducing manual effort and paper creation time .  | LLMs + OpenRouter API + PDF/Text Processing + Smart Token Optimisation   |
 
 
 ---
